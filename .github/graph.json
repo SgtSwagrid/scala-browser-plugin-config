@@ -3,8 +3,7 @@
     "README.md",
     ".github/graph.json",
     ".github/workflows/sync.yml",
-    "build.sbt",
-    "project/sources.properties"
+    "build.sbt"
   ],
   "children": [
     {
