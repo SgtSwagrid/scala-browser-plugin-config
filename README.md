@@ -12,6 +12,7 @@ Updates to these files should be made _here_, not in any of the downstream repos
 
 - Everything from [Scala Config](https://github.com/SgtSwagrid/scala-config).
 - SBT plugins for building browser plugins with [Omnibrowser](https://github.com/SgtSwagrid/omnibrowser), which compiles them to JavaScript with [Scala.js](https://www.scala-js.org/) and lays them out for Chrome and Firefox, and for naming each version by its git tag with [sbt-dynver](https://github.com/sbt/sbt-dynver).
+  Omnibrowser's sbt plugin is built from source like its libraries, at the commit which `project/plugins-browser-plugin.sbt` names (see [Scala Config](https://github.com/SgtSwagrid/scala-config)). Each browser plugin names the same commit in its own build, for Omnibrowser's libraries.
 - A GitHub workflow that packages the plugin for each browser, attaches it to every GitHub release, and submits it to the [Chrome Web Store](https://chromewebstore.google.com/), [Edge Add-ons](https://microsoftedge.microsoft.com/addons) and [Firefox Add-ons](https://addons.mozilla.org/) once it is listed there.
 
 ## 🏗️ Where is this used?
