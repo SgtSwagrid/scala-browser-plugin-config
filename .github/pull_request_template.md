@@ -11,7 +11,7 @@
 <!-- Describe how this was tested to ensure correctness. -->
 
 - [ ] Code compiles without errors or warnings (`sbt compile`)
-- [ ] Code is formatted correctly (`sbt scalafmtCheckRepo`)
+- [ ] Code is formatted correctly (`sbt scalafmtCheckAll`)
 - [ ] All unit tests pass (`sbt test`)
 - [ ] Additional unit tests added for new functionality (if applicable)
 
